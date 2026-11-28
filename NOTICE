@@ -1,0 +1,16 @@
+SongGeneration Studio AMD is an independent experimental adaptation.
+
+Apache-2.0 applies to the original installation scripts, documentation and modifications in this repository. Upstream code, patch context, and assets remain under their respective terms. The installer retrieves those components from their sources and retains the notices they supply.
+
+Studio interface by BazedFrog and Morpheus
+https://github.com/6Morpheus6/SongGeneration-Studio
+Pinned revision 4f200f52c9d9f0df0cc9b94abefeaa9b7d13d45a
+
+LeVo by Tencent AI Lab, retrieved from a preserved source repository
+https://github.com/6Morpheus6/songgeneration-tencent
+Pinned revision b1b03ec93a38ae4a566ad8a22010f51dd49cb803
+See the upstream LICENSE for the SongGeneration terms and third-party notices.
+
+Model and runtime assets are downloaded from Hugging Face. Their sources and
+revisions appear in scripts/model-manifest.json. This repository carries no
+checkpoints, virtual environments, user history or generated media.

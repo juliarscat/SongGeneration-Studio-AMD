@@ -1,0 +1,597 @@
+[
+  {
+    "repo": "6Morpheus6/SongGeneration-Runtime",
+    "revision": "f1484f201c528f653c8ea1fd59e2be98a7233961",
+    "files": [
+      {
+        "path": "ckpt/encode-s12k.pt",
+        "size": 3957949089,
+        "sha256": "e250df56b035f74c1f66f15133f4c78f664d70fa0b09aa9a752b7871bb58c02f"
+      },
+      {
+        "path": "ckpt/model_1rvq/model_2_fixed.safetensors",
+        "size": 4704507596,
+        "sha256": "339a16956b859a82defc02bfd32c3744d11ff942065f6ec9306dfd4400d62110"
+      },
+      {
+        "path": "ckpt/model_septoken/model_2.safetensors",
+        "size": 4808167708,
+        "sha256": "430b7c1c245722fbe3893cd621b3d4a90076404596e9fb1ce987a4a0f2a4fc6f"
+      },
+      {
+        "path": "ckpt/models--lengyue233--content-vec-best/.no_exist/c0b9ba13db21beaa4053faae94c102ebe326fd68/model.safetensors",
+        "size": 0,
+        "git_blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+      },
+      {
+        "path": "ckpt/models--lengyue233--content-vec-best/.no_exist/c0b9ba13db21beaa4053faae94c102ebe326fd68/model.safetensors.index.json",
+        "size": 0,
+        "git_blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+      },
+      {
+        "path": "ckpt/models--lengyue233--content-vec-best/blobs/5186a71b15933aca2d9942db95e1aff02642d1f0",
+        "size": 1388,
+        "git_blob": "5186a71b15933aca2d9942db95e1aff02642d1f0"
+      },
+      {
+        "path": "ckpt/models--lengyue233--content-vec-best/blobs/d8dd400e054ddf4e6be75dab5a2549db748cc99e756a097c496c099f65a4854e",
+        "size": 378342945,
+        "sha256": "d8dd400e054ddf4e6be75dab5a2549db748cc99e756a097c496c099f65a4854e"
+      },
+      {
+        "path": "ckpt/models--lengyue233--content-vec-best/refs/main",
+        "size": 40,
+        "git_blob": "4cc15da092008c1bc9467eff56069d482649aa1c"
+      },
+      {
+        "path": "ckpt/models--lengyue233--content-vec-best/snapshots/c0b9ba13db21beaa4053faae94c102ebe326fd68/config.json",
+        "size": 1388,
+        "git_blob": "5186a71b15933aca2d9942db95e1aff02642d1f0"
+      },
+      {
+        "path": "ckpt/models--lengyue233--content-vec-best/snapshots/c0b9ba13db21beaa4053faae94c102ebe326fd68/pytorch_model.bin",
+        "size": 378342945,
+        "sha256": "d8dd400e054ddf4e6be75dab5a2549db748cc99e756a097c496c099f65a4854e"
+      },
+      {
+        "path": "ckpt/vae/autoencoder_music_1320k.ckpt",
+        "size": 674920616,
+        "sha256": "10ccb6c83613781ad32e998a90597ba7eb9292911a224598da1fd53728eb4cd3"
+      },
+      {
+        "path": "ckpt/vae/stable_audio_1920_vae.json",
+        "size": 3613,
+        "git_blob": "0d74ab4a4c2657ee9689c8783ce2c630acd6df2d"
+      },
+      {
+        "path": "third_party/Qwen2-7B/LICENSE",
+        "size": 11343,
+        "git_blob": "6634c8cc3133b3848ec74b9f275acaaa1ea618ab"
+      },
+      {
+        "path": "third_party/Qwen2-7B/README.md",
+        "size": 4601,
+        "git_blob": "7bed8361ea56b8890ed0ea5c532b4ad11cded8b8"
+      },
+      {
+        "path": "third_party/Qwen2-7B/config.json",
+        "size": 664,
+        "git_blob": "ae477f8df742839e77c615d11b0b1783f6ec2164"
+      },
+      {
+        "path": "third_party/Qwen2-7B/generation_config.json",
+        "size": 138,
+        "git_blob": "cbbb3133034e192527e5321b4c679154e4819ab8"
+      },
+      {
+        "path": "third_party/Qwen2-7B/merges.txt",
+        "size": 1671839,
+        "git_blob": "20024bfe7c83998e9aeaf98a0cd6a2ce6306c2f0"
+      },
+      {
+        "path": "third_party/Qwen2-7B/tokenizer.json",
+        "size": 7028015,
+        "git_blob": "33ea6c72ebb92a237fa2bdf26c5ff16592efcdae"
+      },
+      {
+        "path": "third_party/Qwen2-7B/tokenizer_config.json",
+        "size": 1289,
+        "git_blob": "f4b55f917af273d0dc98b67ec249f6445dd385f5"
+      },
+      {
+        "path": "third_party/Qwen2-7B/vocab.json",
+        "size": 2776833,
+        "git_blob": "4783fe10ac3adce15ac8f358ef5462739852c569"
+      },
+      {
+        "path": "third_party/demucs/__init__.py",
+        "size": 0,
+        "git_blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+      },
+      {
+        "path": "third_party/demucs/ckpt/htdemucs.pth",
+        "size": 168138881,
+        "sha256": "e4378974c3df2fbcf872d2aeb32218e4de376799494579655775a375d09931c2"
+      },
+      {
+        "path": "third_party/demucs/ckpt/htdemucs.yaml",
+        "size": 21,
+        "git_blob": "82750ab8545649c44a9dfb4dd970cf1009949fe8"
+      },
+      {
+        "path": "third_party/demucs/models/__init__.py",
+        "size": 0,
+        "git_blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+      },
+      {
+        "path": "third_party/demucs/models/apply.py",
+        "size": 12367,
+        "git_blob": "c2a75a8f5dafb71f6da3895a1f050c7ad864925e"
+      },
+      {
+        "path": "third_party/demucs/models/audio.py",
+        "size": 10035,
+        "git_blob": "dbd5497533f177f1d523c984a031af276bc06465"
+      },
+      {
+        "path": "third_party/demucs/models/demucs.py",
+        "size": 17020,
+        "git_blob": "2e1e546fd667941174e76dfa7c0e015aa6ccc24e"
+      },
+      {
+        "path": "third_party/demucs/models/htdemucs.py",
+        "size": 37020,
+        "git_blob": "be068b67725893ecf400f495cad6cae26b88f6e6"
+      },
+      {
+        "path": "third_party/demucs/models/pretrained.py",
+        "size": 1076,
+        "git_blob": "2daebf5227c31f5bb654336ef2c6bb9a9efc685d"
+      },
+      {
+        "path": "third_party/demucs/models/spec.py",
+        "size": 1385,
+        "git_blob": "59fae070db0cc104c02fc7d3f0ecc3cae9786e51"
+      },
+      {
+        "path": "third_party/demucs/models/states.py",
+        "size": 4039,
+        "git_blob": "e714026e72d4c2afc672a86e3e9c5c94c919c59f"
+      },
+      {
+        "path": "third_party/demucs/models/transformer.py",
+        "size": 25022,
+        "git_blob": "5aa26db99cae1d4e8cc5faec0b8644cce7f81da7"
+      },
+      {
+        "path": "third_party/demucs/models/utils.py",
+        "size": 3568,
+        "git_blob": "a081abbf27779833d50d40b57c9da19faaad3e56"
+      },
+      {
+        "path": "third_party/demucs/run.py",
+        "size": 4053,
+        "git_blob": "f44a43ba66cd1d84ea00fff6291cf446ca3c52b3"
+      },
+      {
+        "path": "third_party/hub/version.txt",
+        "size": 1,
+        "git_blob": "56a6051ca2b02b04ef92d5150c9ef600403cb1de"
+      },
+      {
+        "path": "third_party/stable_audio_tools/.gitignore",
+        "size": 3099,
+        "git_blob": "3e6aee68b5c0a4c8adb4116acc1e11c589164d85"
+      },
+      {
+        "path": "third_party/stable_audio_tools/LICENSE",
+        "size": 1069,
+        "git_blob": "f119f94cf2ec8269020dd0d8140a4c4b83cc65a1"
+      },
+      {
+        "path": "third_party/stable_audio_tools/LICENSES/LICENSE_ADP.txt",
+        "size": 1067,
+        "git_blob": "f418ac88ed045fcba8f3db4e361c63453d9c848c"
+      },
+      {
+        "path": "third_party/stable_audio_tools/LICENSES/LICENSE_AURALOSS.txt",
+        "size": 11356,
+        "git_blob": "f49a4e16e68b128803cc2dcea614603632b04eac"
+      },
+      {
+        "path": "third_party/stable_audio_tools/LICENSES/LICENSE_DESCRIPT.txt",
+        "size": 1073,
+        "git_blob": "2569ec0b6c85f94f3cd071ba16e9028ccf156be2"
+      },
+      {
+        "path": "third_party/stable_audio_tools/LICENSES/LICENSE_META.txt",
+        "size": 1087,
+        "git_blob": "a45a376fb0fcd4a3de06b6c096e62028929a2dcb"
+      },
+      {
+        "path": "third_party/stable_audio_tools/LICENSES/LICENSE_NVIDIA.txt",
+        "size": 1076,
+        "git_blob": "e9663595cc28938f88d6299acd3ba791542e4c0c"
+      },
+      {
+        "path": "third_party/stable_audio_tools/LICENSES/LICENSE_XTRANSFORMERS.txt",
+        "size": 1065,
+        "git_blob": "b7662801b6e8e9b843491286a67f3fecfef412e9"
+      },
+      {
+        "path": "third_party/stable_audio_tools/README.md",
+        "size": 7175,
+        "git_blob": "a8f5ce3f588c107159a1b259f6c0a344fb61a0bc"
+      },
+      {
+        "path": "third_party/stable_audio_tools/config/model_1920.json",
+        "size": 3613,
+        "git_blob": "0d74ab4a4c2657ee9689c8783ce2c630acd6df2d"
+      },
+      {
+        "path": "third_party/stable_audio_tools/config/model_config.json",
+        "size": 3611,
+        "git_blob": "8e12c2c494d27d2154b9c67cf1b521aa5eefa2e2"
+      },
+      {
+        "path": "third_party/stable_audio_tools/defaults.ini",
+        "size": 1155,
+        "git_blob": "9f240a3771abaab168a008e30ab4aad82e2c7c96"
+      },
+      {
+        "path": "third_party/stable_audio_tools/docs/autoencoders.md",
+        "size": 16108,
+        "git_blob": "7fb48216c2320f7ceccfde64159251c7b27897cd"
+      },
+      {
+        "path": "third_party/stable_audio_tools/docs/conditioning.md",
+        "size": 7711,
+        "git_blob": "c690701fe3a03d94c21fce39ce0c465569bceaa2"
+      },
+      {
+        "path": "third_party/stable_audio_tools/docs/datasets.md",
+        "size": 3700,
+        "git_blob": "931c1ab2f3c7bbfaee00b467df99850d182bc209"
+      },
+      {
+        "path": "third_party/stable_audio_tools/docs/diffusion.md",
+        "size": 7580,
+        "git_blob": "682031be814a1ee62f64733e6a07bb54a63345a9"
+      },
+      {
+        "path": "third_party/stable_audio_tools/docs/pretransforms.md",
+        "size": 2504,
+        "git_blob": "e5ea8a5b7f0818e4a3e91f0df781f17023344775"
+      },
+      {
+        "path": "third_party/stable_audio_tools/pyproject.toml",
+        "size": 80,
+        "git_blob": "7fd26b970b848120ad4f6ab398e1864ab0111e60"
+      },
+      {
+        "path": "third_party/stable_audio_tools/run_gradio.py",
+        "size": 1573,
+        "git_blob": "a3032317cdb3705bbaa05ed5e22d1907bf689f83"
+      },
+      {
+        "path": "third_party/stable_audio_tools/scripts/ds_zero_to_pl_ckpt.py",
+        "size": 617,
+        "git_blob": "fc97dc000fe5c295e2c38ef250220b28a8d96b96"
+      },
+      {
+        "path": "third_party/stable_audio_tools/setup.py",
+        "size": 1290,
+        "git_blob": "7e7470d39b25f03c0e494098175c2fad98bed0d3"
+      },
+      {
+        "path": "third_party/stable_audio_tools/stable_audio_tools/__init__.py",
+        "size": 135,
+        "git_blob": "22446be50eb6617222c50b007a38d06490cbab41"
+      },
+      {
+        "path": "third_party/stable_audio_tools/stable_audio_tools/configs/dataset_configs/custom_metadata/custom_md_example.py",
+        "size": 115,
+        "git_blob": "d7ca14ae77a714a40e760bc56fa97d81fb56983a"
+      },
+      {
+        "path": "third_party/stable_audio_tools/stable_audio_tools/configs/dataset_configs/local_training_example.json",
+        "size": 232,
+        "git_blob": "30c6743f5530ca93140695b0f5c4882fbd85804e"
+      },
+      {
+        "path": "third_party/stable_audio_tools/stable_audio_tools/configs/dataset_configs/s3_wds_example.json",
+        "size": 194,
+        "git_blob": "71e3a8b9ddf3fdf23a2fd23a8d07155328140f74"
+      },
+      {
+        "path": "third_party/stable_audio_tools/stable_audio_tools/configs/model_configs/autoencoders/dac_2048_32_vae.json",
+        "size": 1994,
+        "git_blob": "d0f3eba705c12f4088dbe058d16fc50f3f7d3c06"
+      },
+      {
+        "path": "third_party/stable_audio_tools/stable_audio_tools/configs/model_configs/autoencoders/encodec_musicgen_rvq.json",
+        "size": 2541,
+        "git_blob": "e76bd3d9a12ae028f3038562ce8082b8eadca116"
+      },
+      {
+        "path": "third_party/stable_audio_tools/stable_audio_tools/configs/model_configs/autoencoders/stable_audio_1_0_vae.json",
+        "size": 3146,
+        "git_blob": "26dcb25f3322e79422c7ab288aace9f23e711768"
+      },
+      {
+        "path": "third_party/stable_audio_tools/stable_audio_tools/configs/model_configs/autoencoders/stable_audio_2_0_vae.json",
+        "size": 3611,
+        "git_blob": "fde65dc1da656411e7153a6ad8f54b03385f06fc"
+      },
+      {
+        "path": "third_party/stable_audio_tools/stable_audio_tools/configs/model_configs/autoencoders/stable_audio_vae_1920.json",
+        "size": 3414,
+        "git_blob": "564c315ab028e6a2f001e04a0bd8f7c90624cdbb"
+      },
+      {
+        "path": "third_party/stable_audio_tools/stable_audio_tools/configs/model_configs/dance_diffusion/dance_diffusion_base.json",
+        "size": 346,
+        "git_blob": "a57f9e4abc99157128f505c6f5e5188101808f9b"
+      },
+      {
+        "path": "third_party/stable_audio_tools/stable_audio_tools/configs/model_configs/dance_diffusion/dance_diffusion_base_16k.json",
+        "size": 346,
+        "git_blob": "4319a56731f981d2de1a294c2727e087475d1633"
+      },
+      {
+        "path": "third_party/stable_audio_tools/stable_audio_tools/configs/model_configs/dance_diffusion/dance_diffusion_base_44k.json",
+        "size": 346,
+        "git_blob": "fedb83fa3c741d7c1d4a7215e909862a81730805"
+      },
+      {
+        "path": "third_party/stable_audio_tools/stable_audio_tools/configs/model_configs/dance_diffusion/dance_diffusion_large.json",
+        "size": 347,
+        "git_blob": "f9f96a455ad9e40b4ea624bda4b9c209fea4bcca"
+      },
+      {
+        "path": "third_party/stable_audio_tools/stable_audio_tools/configs/model_configs/txt2audio/stable_audio_1_0.json",
+        "size": 3878,
+        "git_blob": "22db891d8529f894a26a0c7f7d173ef2ae84b744"
+      },
+      {
+        "path": "third_party/stable_audio_tools/stable_audio_tools/configs/model_configs/txt2audio/stable_audio_2_0.json",
+        "size": 4515,
+        "git_blob": "bf8d5742ec183452c683db763753995eb347dfbc"
+      },
+      {
+        "path": "third_party/stable_audio_tools/stable_audio_tools/data/__init__.py",
+        "size": 0,
+        "git_blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+      },
+      {
+        "path": "third_party/stable_audio_tools/stable_audio_tools/data/dataset.py",
+        "size": 24442,
+        "git_blob": "4bc535a1288ab9992fee76c1a2c6f4ff91fdbb24"
+      },
+      {
+        "path": "third_party/stable_audio_tools/stable_audio_tools/data/utils.py",
+        "size": 3235,
+        "git_blob": "848012e46d057129d8383d9d70c80c89e50c77a4"
+      },
+      {
+        "path": "third_party/stable_audio_tools/stable_audio_tools/inference/__init__.py",
+        "size": 0,
+        "git_blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+      },
+      {
+        "path": "third_party/stable_audio_tools/stable_audio_tools/inference/generation.py",
+        "size": 12090,
+        "git_blob": "843ab4b73111ca18d05c4f05b9830f0b1e611508"
+      },
+      {
+        "path": "third_party/stable_audio_tools/stable_audio_tools/inference/sampling.py",
+        "size": 9445,
+        "git_blob": "2229e5089e3407a367df2d382ae039ca6364c489"
+      },
+      {
+        "path": "third_party/stable_audio_tools/stable_audio_tools/inference/utils.py",
+        "size": 979,
+        "git_blob": "6a6c0a57609f68156ad244da9b5819666329772e"
+      },
+      {
+        "path": "third_party/stable_audio_tools/stable_audio_tools/interface/__init__.py",
+        "size": 0,
+        "git_blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+      },
+      {
+        "path": "third_party/stable_audio_tools/stable_audio_tools/interface/gradio.py",
+        "size": 27040,
+        "git_blob": "f38468bc34b88ec6bbe5451a8b11b998430888f8"
+      },
+      {
+        "path": "third_party/stable_audio_tools/stable_audio_tools/models/__init__.py",
+        "size": 76,
+        "git_blob": "7e27bbcb19a00a93e05ed6cf2a3a38895f26975d"
+      },
+      {
+        "path": "third_party/stable_audio_tools/stable_audio_tools/models/adp.py",
+        "size": 55413,
+        "git_blob": "49eb526ab02d16eb4952d346401b1ad2b7e5cb7c"
+      },
+      {
+        "path": "third_party/stable_audio_tools/stable_audio_tools/models/autoencoders.py",
+        "size": 32162,
+        "git_blob": "7c4bdbdcfd5643ee6fe0371b89cb4b5eff20ecfb"
+      },
+      {
+        "path": "third_party/stable_audio_tools/stable_audio_tools/models/blocks.py",
+        "size": 11526,
+        "git_blob": "3c827fd2441e643717d123847236d3d6c003ef4f"
+      },
+      {
+        "path": "third_party/stable_audio_tools/stable_audio_tools/models/bottleneck.py",
+        "size": 10450,
+        "git_blob": "5e81cab4bfb16b615ee21d5e9248e3b455f7eb5b"
+      },
+      {
+        "path": "third_party/stable_audio_tools/stable_audio_tools/models/codebook_patterns.py",
+        "size": 28208,
+        "git_blob": "f9bd2a9b837bd77cb40f3b500b02ea491dfb9da0"
+      },
+      {
+        "path": "third_party/stable_audio_tools/stable_audio_tools/models/conditioners.py",
+        "size": 21455,
+        "git_blob": "e998ab10a884ab113e34f54412e30866fbbd2efb"
+      },
+      {
+        "path": "third_party/stable_audio_tools/stable_audio_tools/models/diffusion.py",
+        "size": 24854,
+        "git_blob": "aead49e28411fd473b99d3980926267dd8d747bb"
+      },
+      {
+        "path": "third_party/stable_audio_tools/stable_audio_tools/models/diffusion_prior.py",
+        "size": 2542,
+        "git_blob": "8529ad28534e5179729a603eb6778c43ae3c9230"
+      },
+      {
+        "path": "third_party/stable_audio_tools/stable_audio_tools/models/discriminators.py",
+        "size": 17583,
+        "git_blob": "b593168df965bb1f57881ea79edbc2f66478c6c2"
+      },
+      {
+        "path": "third_party/stable_audio_tools/stable_audio_tools/models/dit.py",
+        "size": 14700,
+        "git_blob": "4aef6c77b78223c50907c266ad727ab2ce9b9fec"
+      },
+      {
+        "path": "third_party/stable_audio_tools/stable_audio_tools/models/factory.py",
+        "size": 6303,
+        "git_blob": "4188703000ee176342c7f329342f18d6fe747b04"
+      },
+      {
+        "path": "third_party/stable_audio_tools/stable_audio_tools/models/lm.py",
+        "size": 21578,
+        "git_blob": "1897fa72ab716f69e0c6d71236e47cc50f78592e"
+      },
+      {
+        "path": "third_party/stable_audio_tools/stable_audio_tools/models/lm_backbone.py",
+        "size": 5929,
+        "git_blob": "c80cce60b06d9b367b114188444b0890a1990b61"
+      },
+      {
+        "path": "third_party/stable_audio_tools/stable_audio_tools/models/local_attention.py",
+        "size": 8289,
+        "git_blob": "893ce11fce1f263dd02ff2a2ebe8b5e67426f83f"
+      },
+      {
+        "path": "third_party/stable_audio_tools/stable_audio_tools/models/pqmf.py",
+        "size": 13238,
+        "git_blob": "007fdb51ec797554c1cdd4d9363894d743d970bf"
+      },
+      {
+        "path": "third_party/stable_audio_tools/stable_audio_tools/models/pretrained.py",
+        "size": 837,
+        "git_blob": "e83af343587da91af92218f309c969c5a975b5ed"
+      },
+      {
+        "path": "third_party/stable_audio_tools/stable_audio_tools/models/pretransforms.py",
+        "size": 8436,
+        "git_blob": "c9942db59908ce8135f44e45090e928f6c60393a"
+      },
+      {
+        "path": "third_party/stable_audio_tools/stable_audio_tools/models/transformer.py",
+        "size": 26493,
+        "git_blob": "65965b494988026f4f578caf479130202a3f1cb3"
+      },
+      {
+        "path": "third_party/stable_audio_tools/stable_audio_tools/models/utils.py",
+        "size": 3403,
+        "git_blob": "c7f48b7cccf68ece91497d88815a8b886b1bb3f3"
+      },
+      {
+        "path": "third_party/stable_audio_tools/stable_audio_tools/models/wavelets.py",
+        "size": 3240,
+        "git_blob": "a359e39110c168aab960d3f79262b464a660e55e"
+      },
+      {
+        "path": "third_party/stable_audio_tools/stable_audio_tools/training/__init__.py",
+        "size": 91,
+        "git_blob": "f77486b07a478bc88359bf2ece8b9c860df1b054"
+      },
+      {
+        "path": "third_party/stable_audio_tools/stable_audio_tools/training/autoencoders.py",
+        "size": 18386,
+        "git_blob": "c592010e88d2264a945a1d772bc03ec01938ba2d"
+      },
+      {
+        "path": "third_party/stable_audio_tools/stable_audio_tools/training/diffusion.py",
+        "size": 56542,
+        "git_blob": "91058aded69910701eb9f51dc368b6cda4ee4099"
+      },
+      {
+        "path": "third_party/stable_audio_tools/stable_audio_tools/training/factory.py",
+        "size": 10882,
+        "git_blob": "c3216d14d28462ad803400c0059086ec07988f61"
+      },
+      {
+        "path": "third_party/stable_audio_tools/stable_audio_tools/training/lm.py",
+        "size": 10075,
+        "git_blob": "e1fa9f71c805f8d4083919d5c46422c5b7eeb4a8"
+      },
+      {
+        "path": "third_party/stable_audio_tools/stable_audio_tools/training/losses/__init__.py",
+        "size": 21,
+        "git_blob": "37fdea0eb6c3190e7001567cfe17dc296bf811e8"
+      },
+      {
+        "path": "third_party/stable_audio_tools/stable_audio_tools/training/losses/auraloss.py",
+        "size": 23627,
+        "git_blob": "9ab5405d59e8a0749ea78db627d7f898b944cb40"
+      },
+      {
+        "path": "third_party/stable_audio_tools/stable_audio_tools/training/losses/losses.py",
+        "size": 2929,
+        "git_blob": "55b154615d833f68ecc7283a7f78d6a4ab9def31"
+      },
+      {
+        "path": "third_party/stable_audio_tools/stable_audio_tools/training/utils.py",
+        "size": 4146,
+        "git_blob": "5fc58132878234d0f383c584f6bf64f2f57fe4d0"
+      },
+      {
+        "path": "third_party/stable_audio_tools/train.py",
+        "size": 4804,
+        "git_blob": "8dbbfbbb6a99a36c1bffdb613230aff2fb51fa06"
+      },
+      {
+        "path": "third_party/stable_audio_tools/unwrap_model.py",
+        "size": 5512,
+        "git_blob": "4afb7bb7c9229143dac893340862e02573c320ed"
+      }
+    ]
+  },
+  {
+    "repo": "lglg666/SongGeneration-base-new",
+    "revision": "6f5da44b2ec38c5599d475d16cbe89c1af858284",
+    "prefix": "ckpt/songgeneration_base_new",
+    "files": [
+      {
+        "path": "config.yaml",
+        "size": 3349,
+        "sha256": "d846b27d83a9ba33648d51fc5a2db451a89100b66b7007a91d701dfaf3fdf603"
+      },
+      {
+        "path": "model.pt",
+        "size": 11318365836,
+        "sha256": "4ba918b85a34acc9a5fab564e5120eb8588add2d20337040f8a61fd1dbae46ca"
+      }
+    ]
+  },
+  {
+    "repo": "6Morpheus6/new_prompt.pt",
+    "revision": "448ddb17599be9352a3fdb4a3eeb2a6d4223436f",
+    "prefix": "tools",
+    "files": [
+      {
+        "path": "new_prompt.pt",
+        "size": 4745412,
+        "sha256": "ec5113243a3726adf86b46c0cc5838211d7cee25449f2b780f26b24963eb5ad9"
+      }
+    ]
+  }
+]

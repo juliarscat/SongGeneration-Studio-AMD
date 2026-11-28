@@ -1,0 +1,15 @@
+/runtime/
+/.venv/
+/.cache/
+/output/
+/uploads/
+__pycache__/
+*.py[cod]
+*.pt
+*.pth
+*.safetensors
+*.ckpt
+*.flac
+*.wav
+*.log
+.env

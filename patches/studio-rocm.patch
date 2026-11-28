@@ -1,0 +1,137 @@
+--- a/gpu.py
++++ b/gpu.py
+@@ -16,5 +16,5 @@
+ 
+ def get_gpu_info() -> dict:
+-    """Detect GPU and available VRAM for NVIDIA and Apple Silicon (Metal)."""
++    """Detect GPU and available memory for ROCm, NVIDIA and Apple Silicon."""
+     
+     # --- 1. Apple Silicon (Metal) Logik ---
+@@ -71,4 +71,31 @@
+         except Exception as e:
+             print(f"[GPU] Metal Detection error: {e}")
++
++    if platform.system() == "Linux":
++        try:
++            import torch
++
++            if torch.version.hip and torch.cuda.is_available():
++                device = torch.cuda.current_device()
++                free, total = torch.cuda.mem_get_info(device)
++                mib = 1024 ** 2
++                free_gb = free / 1024 ** 3
++                return {
++                    'available': True,
++                    'gpu': {
++                        'name': torch.cuda.get_device_name(device),
++                        'backend': 'ROCm',
++                        'total_mb': total // mib,
++                        'free_mb': free // mib,
++                        'used_mb': (total - free) // mib,
++                        'total_gb': round(total / 1024 ** 3, 1),
++                        'free_gb': round(free_gb, 1),
++                    },
++                    'recommended_mode': 'full' if free_gb >= 24 else 'low',
++                    'can_run_full': free_gb >= 24,
++                    'can_run_low': free_gb >= 10,
++                }
++        except (ImportError, OSError, RuntimeError) as error:
++            print(f"[GPU] ROCm detection error: {error}")
+ 
+     # --- 2. NVIDIA Logik (Linux/Windows) ---
+--- a/config.py
++++ b/config.py
+@@ -16,5 +16,5 @@
+ ROOT_DIR = Path(__file__).parent  # This is app/
+ BASE_DIR = ROOT_DIR  # App resources (models, venv, etc.) are in app/
+-DEFAULT_MODEL = "songgeneration_base"
++DEFAULT_MODEL = "songgeneration_base_new"
+ OUTPUT_DIR = BASE_DIR / "output"
+ UPLOADS_DIR = BASE_DIR / "uploads"
+@@ -30,5 +30,5 @@
+ 
+ # Model Server Configuration
+-MODEL_SERVER_PORT = 42100
++MODEL_SERVER_PORT = 42103
+ MODEL_SERVER_URL = f"http://127.0.0.1:{MODEL_SERVER_PORT}"
+ USE_MODEL_SERVER = True  # Set to False to use old subprocess method
+--- a/schemas.py
++++ b/schemas.py
+@@ -29,5 +29,5 @@
+     auto_prompt_type: Optional[str] = None
+     reference_audio_id: Optional[str] = None
+-    model: str = "songgeneration_base"
++    model: str = "songgeneration_base_new"
+     memory_mode: str = "auto"
+     # Advanced generation parameters
+--- a/main.py
++++ b/main.py
+@@ -249,4 +249,5 @@
+         except asyncio.CancelledError:
+             pass
++    await asyncio.to_thread(stop_model_server)
+ 
+ app = FastAPI(title="SongGeneration Studio", version="1.0.0", lifespan=lifespan)
+--- a/model_server.py
++++ b/model_server.py
+@@ -43,44 +43,4 @@
+     """Check if model server is running (non-blocking)."""
+     return await asyncio.to_thread(is_model_server_running)
+-
+-
+-def kill_process_on_port(port: int) -> bool:
+-    """Kill any process using the specified port."""
+-    try:
+-        if sys.platform == "win32":
+-            result = subprocess.run(
+-                ["netstat", "-ano", "-p", "TCP"],
+-                capture_output=True, text=True, timeout=10
+-            )
+-            for line in result.stdout.split('\n'):
+-                if f":{port}" in line and "LISTENING" in line:
+-                    parts = line.split()
+-                    if len(parts) >= 5:
+-                        pid = parts[-1]
+-                        print(f"[MODEL_SERVER] Killing process {pid} on port {port}", flush=True)
+-                        subprocess.run(["taskkill", "/F", "/PID", pid],
+-                                      capture_output=True, timeout=10)
+-                        time.sleep(2)
+-                        return True
+-        else:
+-            try:
+-                result = subprocess.run(
+-                    ["lsof", "-ti", f":{port}"],
+-                    capture_output=True, text=True, timeout=10
+-                )
+-                if result.stdout.strip():
+-                    pid = result.stdout.strip().split('\n')[0]
+-                    print(f"[MODEL_SERVER] Killing process {pid} on port {port}", flush=True)
+-                    subprocess.run(["kill", "-9", pid], capture_output=True, timeout=10)
+-                    time.sleep(2)
+-                    return True
+-            except FileNotFoundError:
+-                subprocess.run(["fuser", "-k", f"{port}/tcp"],
+-                              capture_output=True, timeout=10)
+-                time.sleep(2)
+-                return True
+-    except Exception as e:
+-        print(f"[MODEL_SERVER] Failed to kill process on port {port}: {e}", flush=True)
+-    return False
+ 
+ 
+@@ -156,6 +116,4 @@
+         return True
+ 
+-    await asyncio.to_thread(kill_process_on_port, MODEL_SERVER_PORT)
+-
+     print("[MODEL_SERVER] Starting model server...", flush=True)
+ 
+--- a/web/static/hooks.js
++++ b/web/static/hooks.js
+@@ -90,5 +90,5 @@
+     const [models, setModels] = useState([]);
+     const [allModels, setAllModels] = useState([]);
+-    const [selectedModel, setSelectedModel] = useState('songgeneration_base');
++    const [selectedModel, setSelectedModel] = useState('songgeneration_base_new');
+     const [hasReadyModel, setHasReadyModel] = useState(false);
+     const [recommendedModel, setRecommendedModel] = useState(null);

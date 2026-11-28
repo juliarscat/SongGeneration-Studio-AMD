@@ -1,0 +1,10 @@
+name: Check project files
+on: [push, pull_request]
+jobs:
+  syntax:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: bash -n install.sh && bash -n launch.sh && bash -n scripts/open-studio.sh
+      - run: python3 -m py_compile scripts/*.py
+      - run: python3 -m json.tool scripts/model-manifest.json > /dev/null
